@@ -4,7 +4,7 @@
 A self-balancing inverted pendulum using an MPU6050 IMU, reaction wheel, complementary filter, and PID-based feedback control.
 
 <p align="center">
-  <img src="images/pendulum-front.jpeg" width="400" alt="Front view of inverted pendulum">
+  <img src="imagesAndVideoDemo/pendulum-front.jpeg" width="400" alt="Front view of inverted pendulum">
 </p>
 
 ## Overview
