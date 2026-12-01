@@ -1,2 +1,1 @@
-# ReactionCube
-An inverted Pendulum with a goal of balancing a cube
+#Reaction Wheel Inverted Pendulum
